@@ -1,0 +1,8 @@
+{
+  "_comment": "This is my portfolio's content file. To add an article or project, simply add a new object to the corresponding array below. Follow the structure and examples in guide.txt. Remember to upload your full article/project HTML files to the 'articles' and 'projects' folders and link to them correctly.",
+
+  "articles": [],
+
+  "projects": []
+}
+
